@@ -29,9 +29,6 @@ function parseJson(text) {
   }
 }
 
-// The session connects the manifest's server itself, with the user's server_url applied;
-// $.mcp.connect dials the manifest's default URL instead, so find the session's connection
-// by name and fall back to connect only when no name answers.
 async function call($, tool, args) {
   if (server) return $.mcp.call(server, tool, args)
   let failure
