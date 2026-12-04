@@ -27,6 +27,39 @@ claude mcp add --transport http asoka https://app.asoka.com/mcp/asoka/v1
 Update from the **Installed** tab in `/plugin`, or with
 `claude plugin update asoka@asoka-plugins`.
 
+## Claude desktop app
+
+The desktop app's plugin search covers Anthropic's directory only, so searching
+for Asoka finds nothing. Add this repository as a marketplace first:
+
+1. On the **Plugins** page, open **Add** and choose **Add marketplace**.
+
+   ![The Add menu with Add marketplace](docs/claude-desktop/1-add-marketplace.png)
+
+2. Choose **Add from a repository**.
+
+   ![The Add marketplace dialog](docs/claude-desktop/2-from-repository.png)
+
+3. Type `https://github.com/asokahq/plugins`, pick
+   **Use "https://github.com/asokahq/plugins"** and click **Sync**.
+
+   ![The repository URL filled in, ready to sync](docs/claude-desktop/3-sync.png)
+
+4. Asoka is listed. Click **Add to this computer**.
+
+   ![Asoka with Add to this computer](docs/claude-desktop/4-add-to-computer.png)
+
+5. Click **Continue** on the warning about plugins that run code.
+
+   ![The warning about plugins that run code](docs/claude-desktop/5-trust.png)
+
+6. Asoka shows as **Added**.
+
+   ![Asoka added](docs/claude-desktop/6-added.png)
+
+Then start a new Code session, type `/mcp`, pick `asoka` and sign in in the
+browser. `/asoka:setup` confirms you are connected.
+
 ## Codex
 
 ```bash

@@ -2,6 +2,11 @@
 
 One entry per `version` in `plugin.json`. A release is a version bump merged to `main` and a `v<version>` tag by hand.
 
+## 0.4.3
+
+- The server URL is written into the manifest, and the `server_url` option is gone. The Claude desktop app compared the template `${user_config.server_url}` with the URL the session connected to, so signing in from the app failed with "This session's copy of the connector points at a different server URL than the one shown here". To test against another server, edit the URL in a checkout and load it with `--plugin-dir`.
+- README: install steps for the Claude desktop app, with screenshots.
+
 ## 0.4.2
 
 - Claude Code mod: `get_request` calls go to the server exactly as Claude wrote them. 0.4.1 added `wait_until: "next_message"` to each call, and Claude Code's auto mode refused to run the changed call, so Claude had to send it again. Claude Code now gets the server's default `turn_end`, which returns Asoka's messages together once its turn ends.
